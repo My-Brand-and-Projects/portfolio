@@ -77,7 +77,7 @@ export const projects = [
     name: "Tripcart",
     category: "SaaS · Travel Technology · Booking Platform",
     summary:
-      "Building and improving a tour-operator SaaS platform across backend, frontend, payments, analytics and product UX.",
+      "I built and own the checkout and booking flow, seven payment gateways, analytics and email notifications on a SaaS platform for tour operators.",
     tags: ["Laravel", "PHP", "MySQL", "Vue", "Livewire", "Alpine.js", "Payments", "GA4", "GTM"],
     cardCta: { label: "View Case Study", href: "/work/tripcart" },
     visitCta: { label: "Visit Tripcart", href: "https://tripcart.com/" },
@@ -132,29 +132,57 @@ export const tripcart = {
   website: "https://tripcart.com/",
   category: "SaaS · Travel Technology · Booking Platform",
   role: "Laravel Developer",
-  involvement: "From the beginning / ongoing professional work",
+  involvement: "From the beginning, ongoing",
   productBlurb:
-    "Tripcart is a SaaS platform built for tour operators and travel businesses.",
-  contribution: {
-    backend: [
-      "Laravel",
-      "Business logic",
-      "Booking workflows",
-      "Pricing logic",
-      "Validation",
-      "APIs",
-      "Database-driven functionality",
-    ],
-    frontend: [
-      "Vue",
-      "Livewire",
-      "Alpine.js",
-      "Interactive interfaces",
-      "Checkout experience",
-      "Admin interfaces",
-      "UI improvements",
-    ],
+    "Tripcart is a SaaS platform where tour operators build their website, manage tours and take bookings. I’ve worked on it from the beginning, and these are the parts I built and own.",
+  technologies: ["Laravel", "PHP", "MySQL", "Vue", "Livewire", "Alpine.js"],
+  outcomeStat: {
+    value: "100+ travel agencies",
+    note: "Publicly reported by Tripcart.",
   },
+  stories: [
+    {
+      title: "Checkout and booking flow",
+      paragraphs: [
+        "This is the part of Tripcart I know best. A booking has to be stored accurately and then shown correctly everywhere it appears, so I treat the data and the interface as one problem.",
+        "I work on the whole path, from how a booking is saved to what the customer sees at checkout. That includes finding and fixing bugs in how booking amounts were calculated.",
+      ],
+      options: [
+        {
+          title: "Closing the tab doesn’t lose the booking",
+          body: "If a customer pays and never returns to the site, the payment provider’s webhook still completes the booking.",
+        },
+        {
+          title: "A booking keeps its original price",
+          body: "If a tour’s price changes later, existing bookings stay at the price they were booked at, so the record always matches what was agreed.",
+        },
+      ],
+    },
+    {
+      title: "Analytics agencies can set up themselves",
+      paragraphs: [
+        "Agencies wanted different things from tracking. Some only need the basics, while others want full control. My idea was to support both without making either one complicated.",
+      ],
+      options: [
+        {
+          title: "The simple way: GA4",
+          body: "The agency adds its GA4 measurement ID, and Tripcart’s standard events start tracking.",
+        },
+        {
+          title: "The full-control way: GTM",
+          body: "The agency imports a ready-made GTM setup as JSON and puts its GA4 ID in one variable. It gets the same events and can add its own tracking in the same place, with no extra configuration in Tripcart.",
+        },
+      ],
+      tags: ["view_item", "begin_checkout", "purchase"],
+    },
+    {
+      title: "Email notifications",
+      paragraphs: [
+        "Booking emails are critical: if one goes wrong, a customer or an agency misses something important. I own this flow end to end, including configuration, header and footer settings, and email logs.",
+        "I’ve kept it optimized and safe, from the code itself to how agencies use it.",
+      ],
+    },
+  ],
   paymentGateways: [
     "Himalayan Bank Limited",
     "Global IME Bank",
@@ -164,55 +192,36 @@ export const tripcart = {
     "Getnet — Chile",
     "Razorpay",
   ],
-  analytics: {
-    technologies: ["Google Analytics 4", "Google Tag Manager", "DataLayer", "Ecommerce tracking"],
-    events: ["view_item", "begin_checkout", "purchase"],
-    problem:
-      "A multi-tenant SaaS platform needs to track customer behavior across many agency websites while ensuring each agency's analytics data reaches the correct property.",
-  },
-  paymentsHeadline: "One product. Many payment ecosystems.",
+  paymentsHeadline: "One product. Seven payment gateways.",
   paymentsBlurb:
-    "Working with payment integrations means dealing with different APIs, authentication mechanisms, payment states, currencies, capture/refund behavior and provider-specific requirements.",
-  uxHeadline: "Engineering is only half the job.",
-  uxBlurb:
-    "A feature isn't finished just because the backend works. I care about how it behaves from the user's perspective — how clearly information is presented, how validation behaves, how edge cases are handled and whether the overall flow makes sense.",
-  uxAreas: [
-    "Checkout UX",
-    "Form behavior",
-    "Validation",
-    "Pricing presentation",
-    "Admin interfaces",
-    "Navigation",
-    "User feedback",
-    "Responsive behavior",
-    "Edge cases",
-    "Payment flows",
+    "I built these integrations. Each provider has its own API, authentication, payment states, currencies and refund behavior, and checkout has to work the same way for the customer whichever one is used.",
+  featuresHeadline: "Also built and owned",
+  features: [
+    {
+      title: "Nested pages and posts",
+      body: "Multi-level parent pages for the blog and website. It had been left out earlier, so I took responsibility for it and shipped it.",
+    },
+    {
+      title: "Redirects",
+      body: "Redirect management for agency websites. When a page’s URL changes, the old address redirects to the new one automatically.",
+    },
+    {
+      title: "Blocked dates",
+      body: "Lets operators block dates so they can’t be booked.",
+    },
+    {
+      title: "Global website settings",
+      body: "Brand colors, typography and scroll-to-top, across both backend and frontend.",
+    },
+    {
+      title: "SEO",
+      body: "Permalinks and metadata, built with an understanding of how each part affects search.",
+    },
+    {
+      title: "Performance",
+      body: "Faster dashboard APIs and a lighter website frontend: icons and fonts hosted locally, optimized images and fewer unnecessary scripts.",
+    },
   ],
-  caseStudy: {
-    product:
-      "Tripcart is a SaaS platform that lets tour operators and travel businesses build websites, manage tours and itineraries, and accept bookings.",
-    problemSpace:
-      "Building a SaaS product for travel businesses means handling complex booking logic, pricing, availability, capacity and payments — across many different agencies and markets.",
-    flow: [
-      "Customer",
-      "Website",
-      "Tour discovery",
-      "Booking",
-      "Checkout",
-      "Payment",
-      "Confirmation",
-      "Agency dashboard",
-      "Analytics",
-    ],
-    myContribution: "Backend + frontend + integrations + product improvements.",
-    challenges:
-      "Payments, multi-tenant analytics, pricing, booking flows, emails, validation and production edge cases.",
-    productThinking: "How functionality and UX work together.",
-  },
-  outcomeStat: {
-    value: "100+ travel agencies",
-    note: "Publicly reported by Tripcart.",
-  },
 };
 
 export const coachpodium = {
