@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Reveal from "../Reveal";
 import { tripcart } from "@/lib/content";
 import { ArrowUpRight } from "../icons";
@@ -40,6 +41,10 @@ export default function Tripcart() {
           </div>
         </Reveal>
 
+        <Reveal>
+          <Figure {...tripcart.image} priority />
+        </Reveal>
+
         {/* Stories */}
         {tripcart.stories.map((story) => (
           <Reveal key={story.title}>
@@ -70,6 +75,13 @@ export default function Tripcart() {
                       <span key={tag} className="chip font-mono text-[11px]">
                         {tag}
                       </span>
+                    ))}
+                  </div>
+                )}
+                {story.images && (
+                  <div className="mt-8 space-y-6">
+                    {story.images.map((image) => (
+                      <Figure key={image.src} {...image} />
                     ))}
                   </div>
                 )}
@@ -107,5 +119,30 @@ export default function Tripcart() {
         </Reveal>
       </div>
     </section>
+  );
+}
+
+type FigureProps = {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption: string;
+  priority?: boolean;
+};
+
+function Figure({ src, width, height, alt, caption, priority = false }: FigureProps) {
+  return (
+    <figure>
+      <Image
+        src={src}
+        width={width}
+        height={height}
+        alt={alt}
+        priority={priority}
+        className="h-auto w-full rounded-card border border-line"
+      />
+      <figcaption className="mt-3 text-xs text-muted">{caption}</figcaption>
+    </figure>
   );
 }

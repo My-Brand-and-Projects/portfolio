@@ -77,7 +77,7 @@ export const projects = [
     name: "Tripcart",
     category: "SaaS · Travel Technology · Booking Platform",
     summary:
-      "I built and own the checkout and booking flow, seven payment gateways, analytics and email notifications on a SaaS platform for tour operators.",
+      "A SaaS platform for tour operators. In version 1, I built the checkout and booking flow, seven payment gateways, analytics and email notifications.",
     tags: ["Laravel", "PHP", "MySQL", "Vue", "Livewire", "Alpine.js", "Payments", "GA4", "GTM"],
     cardCta: { label: "View Case Study", href: "/work/tripcart" },
     visitCta: { label: "Visit Tripcart", href: "https://tripcart.com/" },
@@ -132,20 +132,27 @@ export const tripcart = {
   website: "https://tripcart.com/",
   category: "SaaS · Travel Technology · Booking Platform",
   role: "Laravel Developer",
-  involvement: "From the beginning, ongoing",
+  involvement: "Version 1, from the beginning",
   productBlurb:
-    "Tripcart is a SaaS platform where tour operators build their website, manage tours and take bookings. I’ve worked on it from the beginning, and these are the parts I built and own.",
+    "Tripcart is a SaaS platform where tour operators build their website, manage tours and take bookings. I worked on version 1 from the beginning, and these are the parts I built and owned.",
   technologies: ["Laravel", "PHP", "MySQL", "Vue", "Livewire", "Alpine.js"],
   outcomeStat: {
     value: "100+ travel agencies",
     note: "Publicly reported by Tripcart.",
   },
+  image: {
+    src: "/images/tripcart/v1-checkout.webp",
+    width: 1800,
+    height: 1274,
+    alt: "Tripcart version 1 checkout: number of travelers, room selection, tour details, and a price breakdown with add-ons, bank charge and total",
+    caption: "Checkout in Tripcart version 1, on a demo site.",
+  },
   stories: [
     {
       title: "Checkout and booking flow",
       paragraphs: [
-        "This is the part of Tripcart I know best. A booking has to be stored accurately and then shown correctly everywhere it appears, so I treat the data and the interface as one problem.",
-        "I work on the whole path, from how a booking is saved to what the customer sees at checkout. That includes finding and fixing bugs in how booking amounts were calculated.",
+        "This is the part of Tripcart I know best. A booking has to be stored accurately and then shown correctly everywhere it appears, so I treated the data and the interface as one problem.",
+        "I worked on the whole path, from how a booking is saved to what the customer sees at checkout. That included finding and fixing bugs in how booking amounts were calculated.",
       ],
       options: [
         {
@@ -170,16 +177,41 @@ export const tripcart = {
         },
         {
           title: "The full-control way: GTM",
-          body: "The agency imports a ready-made GTM setup as JSON and puts its GA4 ID in one variable. It gets the same events and can add its own tracking in the same place, with no extra configuration in Tripcart.",
+          body: "The agency adds its GTM container ID in Tripcart, imports the ready-made setup, and puts its GA4 ID in one variable. It gets the same events and can add its own tracking in GTM.",
         },
       ],
       tags: ["view_item", "begin_checkout", "purchase"],
+      images: [
+        {
+          src: "/images/tripcart/v1-analytics-ga4.webp",
+          width: 1400,
+          height: 432,
+          alt: "Tripcart analytics settings with Measurement ID selected as the connection method and one field for the GA4 ID",
+          caption: "The simple way: one GA4 measurement ID.",
+        },
+        {
+          src: "/images/tripcart/v1-analytics-gtm.webp",
+          width: 1400,
+          height: 432,
+          alt: "Tripcart analytics settings with GTM Container selected as the connection method and one field for the container ID",
+          caption: "The full-control way: a GTM container.",
+        },
+      ],
     },
     {
       title: "Email notifications",
       paragraphs: [
-        "Booking emails are critical: if one goes wrong, a customer or an agency misses something important. I own this flow end to end, including configuration, header and footer settings, and email logs.",
-        "I’ve kept it optimized and safe, from the code itself to how agencies use it.",
+        "Booking emails are critical: if one goes wrong, a customer or an agency misses something important. I owned this flow end to end, including configuration, header and footer settings, and email logs.",
+        "I kept it optimized and safe, from the code itself to how agencies use it.",
+      ],
+      images: [
+        {
+          src: "/images/tripcart/v1-email-settings.webp",
+          width: 1400,
+          height: 764,
+          alt: "Tripcart email settings with tabs for notifications, settings, header and footer, and email logs, showing the booking confirmation template",
+          caption: "Email notifications in Tripcart version 1, with tabs for settings, header and footer, and logs.",
+        },
       ],
     },
   ],
@@ -194,7 +226,7 @@ export const tripcart = {
   ],
   paymentsHeadline: "One product. Seven payment gateways.",
   paymentsBlurb:
-    "I built these integrations. Each provider has its own API, authentication, payment states, currencies and refund behavior, and checkout has to work the same way for the customer whichever one is used.",
+    "I built these integrations from scratch in version 1. Each provider has its own API, authentication, payment states, currencies and refund behavior, and checkout had to work the same way for the customer whichever one is used.",
   featuresHeadline: "Also built and owned",
   features: [
     {
