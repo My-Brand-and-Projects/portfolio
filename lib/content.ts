@@ -79,7 +79,7 @@ export const projects = [
     summary:
       "Building and improving a tour-operator SaaS platform across backend, frontend, payments, analytics and product UX.",
     tags: ["Laravel", "PHP", "MySQL", "Vue", "Livewire", "Alpine.js", "Payments", "GA4", "GTM"],
-    cardCta: { label: "View Case Study", href: "#tripcart" },
+    cardCta: { label: "View Case Study", href: "/work/tripcart" },
     visitCta: { label: "Visit Tripcart", href: "https://tripcart.com/" },
     priority: 1,
   },
@@ -91,7 +91,7 @@ export const projects = [
     summary:
       "Contributing across frontend, backend and integrations, building and improving features on a coaching platform.",
     tags: ["Laravel", "PHP", "Vue", "Integrations", "SaaS"],
-    cardCta: { label: "View Case Study", href: "#coachpodium" },
+    cardCta: { label: "View Case Study", href: "/work/coachpodium" },
     visitCta: { label: "Visit CoachPodium", href: "https://coachpodium.com/" },
     priority: 2,
   },
@@ -110,7 +110,7 @@ export const projects = [
       "Team Collaboration",
       "Web Development",
     ],
-    cardCta: { label: "View Case Study", href: "#creativelaya" },
+    cardCta: { label: "View Case Study", href: "/work/creativelaya" },
     visitCta: { label: "Visit Creativelaya", href: "https://creativelaya.com.np/" },
     priority: 3,
   },
@@ -122,7 +122,7 @@ export const projects = [
     summary:
       "Designed and built the club's website while serving as Vice President Public Relations.",
     tags: ["UI/UX", "Web Development", "Leadership", "Community"],
-    cardCta: { label: "View Case Study", href: "#toastmasters" },
+    cardCta: { label: "View Case Study", href: "/work/toastmasters" },
     visitCta: { label: "Visit Website", href: "https://founderstoastmasters.com/" },
     priority: 4,
   },
@@ -391,16 +391,14 @@ export const toastmasters = {
 export const leadership = {
   heading: "Leadership beyond code.",
   progression: [
-    { role: "SAA", note: "Operational foundation" },
-    { role: "VPPR", note: "Communication + digital presence" },
-    { role: "VPE", note: "Education + member development" },
+    { role: "Sergeant at Arms", note: "Operational foundation" },
+    { role: "Vice President Public Relations", note: "Communication + digital presence" },
+    { role: "Vice President Education", note: "Education + member development (current)" },
   ],
-  current: "Vice President Education",
-  previous: ["Vice President Public Relations", "Sergeant at Arms"],
   blurb:
     "My involvement with Toastmasters has evolved from supporting club operations to leading communications and now helping coordinate education and member development.",
   connection:
-    "The VPPR role also gave me the opportunity to combine communication, leadership and engineering by designing and building the club's website.",
+    "The public relations role also gave me the opportunity to combine communication, leadership and engineering by designing and building the club's website.",
   skills: [
     "Leadership",
     "Public speaking",
@@ -431,79 +429,6 @@ export const stack = {
     "Getnet — Chile",
     "Razorpay",
   ],
-  contextual: [
-    {
-      title: "Laravel",
-      tag: "Core",
-      body: "Used across SaaS products, business logic, APIs, booking systems and integrations.",
-    },
-    {
-      title: "Vue / Livewire / Alpine.js",
-      tag: "Frontend",
-      body: "Used to build interactive product interfaces and improve user experience.",
-    },
-    {
-      title: "Payment Integrations",
-      tag: "Integrations",
-      body: "Experience across regional and international payment providers.",
-    },
-  ],
-};
-
-export const philosophy = {
-  heading: "How I build",
-  principles: [
-    {
-      index: "01",
-      title: "Understand before implementing",
-      body: "A ticket describes what needs to change. Understanding the product explains why.",
-    },
-    {
-      index: "02",
-      title: "Functionality is only the beginning",
-      body: "A feature should work reliably, but it should also make sense to the person using it.",
-    },
-    {
-      index: "03",
-      title: "Details matter",
-      body: "Validation, edge cases, feedback states and small interactions often determine whether software feels polished.",
-    },
-    {
-      index: "04",
-      title: "Leave the product better",
-      body: "Every piece of work is an opportunity to improve something — functionality, usability, maintainability or clarity.",
-    },
-  ],
-  productMindsetHeading: "I think beyond the ticket.",
-  traditional: ["Requirement", "Code", "Done"],
-  bibek: ["Requirement", "Understand", "Build", "Test", "Experience", "Refine", "Improve"],
-  beyondHeading: "Build · Improve · Lead",
-  pillars: [
-    {
-      title: "Engineering",
-      body: "Building reliable systems and solving technical problems.",
-    },
-    {
-      title: "Product & UX",
-      body: "Understanding the user experience and improving the product beyond the immediate requirement.",
-    },
-    {
-      title: "Leadership",
-      body: "Collaborating with designers, mentoring engineers and taking responsibility for the quality of the overall outcome.",
-    },
-  ],
-};
-
-export const github = {
-  heading: "Explore what I build.",
-  url: "https://github.com/bibek-jaiswal045",
-  cta: "GitHub ↗",
-  note: "Public repositories only. Company and private project work is not shown here.",
-};
-
-export const linkedin = {
-  url: "https://www.linkedin.com/in/bibek-jaiswal-463289271",
-  cta: "Connect on LinkedIn ↗",
 };
 
 export const contact = {
@@ -521,13 +446,13 @@ export const contact = {
 export const nav = {
   brand: "Bibek Jaiswal",
   links: [
-    { label: "About", href: "#about" },
-    { label: "Work", href: "#work" },
-    { label: "Leadership", href: "#leadership" },
-    { label: "Stack", href: "#stack" },
-    { label: "Contact", href: "#contact" },
+    { label: "Work", href: "/#work" },
+    { label: "About", href: "/#about" },
+    { label: "Leadership", href: "/#leadership" },
+    { label: "Stack", href: "/#stack" },
+    { label: "Contact", href: "/#contact" },
   ],
-  cta: { label: "Let's Connect", href: "#contact" },
+  cta: { label: "Let's Connect", href: "/#contact" },
 };
 
 export type BrandId = "signal" | "vermilion" | "apricot";

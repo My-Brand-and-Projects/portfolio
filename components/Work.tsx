@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import Reveal from "./Reveal";
 import { useBrand } from "./BrandProvider";
 import { projects, brands } from "@/lib/content";
@@ -53,9 +54,13 @@ export default function Work() {
                   </div>
 
                   <div className="mt-6 flex flex-wrap items-center gap-3 pt-2">
-                    <a href={project.cardCta.href} className="btn-secondary text-xs">
+                    <Link
+                      href={project.cardCta.href}
+                      aria-label={`${project.cardCta.label}: ${project.name}`}
+                      className="btn-secondary text-xs"
+                    >
                       {project.cardCta.label}
-                    </a>
+                    </Link>
                     <a
                       href={project.visitCta.href}
                       target="_blank"

@@ -4,11 +4,11 @@ import { ArrowUpRight } from "../icons";
 
 export default function CoachPodium() {
   return (
-    <section id="coachpodium" className="scroll-mt-20 border-t border-line py-20 sm:py-28">
+    <section className="pb-20 pt-10 sm:pb-28">
       <div className="container-content space-y-16">
         <Reveal>
           <div className="flex flex-wrap items-baseline justify-between gap-3">
-            <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">CoachPodium</h2>
+            <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">CoachPodium</h1>
             <span className="chip">{coachpodium.category}</span>
           </div>
           <p className="prose-copy mt-4 max-w-2xl">{coachpodium.blurb}</p>
@@ -25,9 +25,9 @@ export default function CoachPodium() {
         <div className="grid gap-6 md:grid-cols-2">
           <Reveal>
             <div className="card h-full">
-              <h3 className="text-sm font-medium uppercase tracking-wider text-muted">
+              <h2 className="text-sm font-medium uppercase tracking-wider text-muted">
                 Public-facing functionality
-              </h3>
+              </h2>
               <ul className="mt-4 space-y-2">
                 {coachpodium.publicFunctionality.map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm text-white">
@@ -40,7 +40,7 @@ export default function CoachPodium() {
           </Reveal>
           <Reveal delay={100}>
             <div className="card h-full">
-              <h3 className="text-sm font-medium uppercase tracking-wider text-muted">My contribution</h3>
+              <h2 className="text-sm font-medium uppercase tracking-wider text-muted">My contribution</h2>
               <p className="mt-3 text-sm leading-relaxed text-muted">{coachpodium.contribution}</p>
               <div className="mt-5 space-y-3 text-sm">
                 <Row label="Backend" value={coachpodium.areas.backend} />
@@ -53,7 +53,7 @@ export default function CoachPodium() {
         </div>
 
         <Reveal>
-          <h3 className="text-xl font-semibold text-white">Case study</h3>
+          <h2 className="text-xl font-semibold text-white">Case study</h2>
           <div className="mt-6 grid gap-8 lg:grid-cols-2">
             <div className="space-y-6">
               <StudyBlock title="The product" body={coachpodium.caseStudy.product} />
@@ -105,7 +105,7 @@ function Row({ label, value }: { label: string; value: string }) {
 function StudyBlock({ title, body }: { title: string; body: string }) {
   return (
     <div>
-      <h4 className="text-sm font-semibold uppercase tracking-wider text-accentSoft">{title}</h4>
+      <h3 className="text-sm font-semibold uppercase tracking-wider text-accentSoft">{title}</h3>
       <p className="mt-2 text-sm leading-relaxed text-muted">{body}</p>
     </div>
   );

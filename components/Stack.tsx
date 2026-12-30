@@ -64,20 +64,6 @@ export default function Stack() {
             </div>
           </div>
         </Reveal>
-
-        <div className="grid gap-6 md:grid-cols-3">
-          {stack.contextual.map((item, i) => (
-            <Reveal key={item.title} delay={i * 80}>
-              <div className="card h-full">
-                <div className="flex items-center justify-between">
-                  <h3 className="text-lg font-semibold text-white">{item.title}</h3>
-                  <span className="chip text-[10px]">{item.tag}</span>
-                </div>
-                <p className="mt-3 text-sm leading-relaxed text-muted">{item.body}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
       </div>
     </section>
   );

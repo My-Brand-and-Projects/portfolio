@@ -4,12 +4,12 @@ import { ArrowUpRight } from "../icons";
 
 export default function Tripcart() {
   return (
-    <section id="tripcart" className="scroll-mt-20 border-t border-line py-20 sm:py-28">
+    <section className="pb-20 pt-10 sm:pb-28">
       <div className="container-content space-y-20">
         {/* Header */}
         <Reveal>
           <div className="flex flex-wrap items-baseline justify-between gap-3">
-            <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">Tripcart</h2>
+            <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Tripcart</h1>
             <span className="chip">{tripcart.category}</span>
           </div>
           <p className="prose-copy mt-4 max-w-2xl">{tripcart.productBlurb}</p>
@@ -27,7 +27,7 @@ export default function Tripcart() {
         <div className="grid gap-6 md:grid-cols-2">
           <Reveal>
             <div className="card h-full">
-              <h3 className="text-sm font-medium uppercase tracking-wider text-muted">Backend</h3>
+              <h2 className="text-sm font-medium uppercase tracking-wider text-muted">Backend</h2>
               <ul className="mt-4 space-y-2">
                 {tripcart.contribution.backend.map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm text-white">
@@ -40,7 +40,7 @@ export default function Tripcart() {
           </Reveal>
           <Reveal delay={100}>
             <div className="card h-full">
-              <h3 className="text-sm font-medium uppercase tracking-wider text-muted">Frontend</h3>
+              <h2 className="text-sm font-medium uppercase tracking-wider text-muted">Frontend</h2>
               <ul className="mt-4 space-y-2">
                 {tripcart.contribution.frontend.map((item) => (
                   <li key={item} className="flex items-center gap-2 text-sm text-white">
@@ -56,7 +56,7 @@ export default function Tripcart() {
         {/* Analytics */}
         <Reveal>
           <div className="card">
-            <h3 className="text-xl font-semibold text-white">Multi-tenant analytics</h3>
+            <h2 className="text-xl font-semibold text-white">Multi-tenant analytics</h2>
             <p className="prose-copy mt-3 max-w-2xl">{tripcart.analytics.problem}</p>
             <div className="mt-6 grid gap-6 md:grid-cols-2">
               <div>
@@ -85,7 +85,7 @@ export default function Tripcart() {
 
         {/* Payments map */}
         <Reveal>
-          <h3 className="text-2xl font-semibold text-white sm:text-3xl">{tripcart.paymentsHeadline}</h3>
+          <h2 className="text-2xl font-semibold text-white sm:text-3xl">{tripcart.paymentsHeadline}</h2>
           <p className="prose-copy mt-3 max-w-2xl">{tripcart.paymentsBlurb}</p>
           <div className="mt-8 rounded-2xl border border-line bg-panel/40 p-6">
             <p className="text-xs uppercase tracking-wider text-muted">Providers I&apos;ve worked with</p>
@@ -104,7 +104,7 @@ export default function Tripcart() {
         {/* Product & UX */}
         <Reveal>
           <div className="card border-accent/30">
-            <h3 className="text-2xl font-semibold text-white sm:text-3xl">{tripcart.uxHeadline}</h3>
+            <h2 className="text-2xl font-semibold text-white sm:text-3xl">{tripcart.uxHeadline}</h2>
             <p className="prose-copy mt-3 max-w-2xl">{tripcart.uxBlurb}</p>
             <div className="mt-6 flex flex-wrap gap-2">
               {tripcart.uxAreas.map((area) => (
@@ -118,7 +118,7 @@ export default function Tripcart() {
 
         {/* Case study flow */}
         <Reveal>
-          <h3 className="text-xl font-semibold text-white">Case study</h3>
+          <h2 className="text-xl font-semibold text-white">Case study</h2>
           <div className="mt-6 grid gap-8 lg:grid-cols-2">
             <div className="space-y-6">
               <StudyBlock title="Product" body={tripcart.caseStudy.product} />
@@ -170,7 +170,7 @@ export default function Tripcart() {
 function StudyBlock({ title, body }: { title: string; body: string }) {
   return (
     <div>
-      <h4 className="text-sm font-semibold uppercase tracking-wider text-accentSoft">{title}</h4>
+      <h3 className="text-sm font-semibold uppercase tracking-wider text-accentSoft">{title}</h3>
       <p className="mt-2 text-sm leading-relaxed text-muted">{body}</p>
     </div>
   );

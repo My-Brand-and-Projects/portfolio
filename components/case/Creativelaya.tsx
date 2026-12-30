@@ -4,12 +4,12 @@ import { ArrowUpRight } from "../icons";
 
 export default function Creativelaya() {
   return (
-    <section id="creativelaya" className="scroll-mt-20 border-t border-line py-20 sm:py-28">
+    <section className="pb-20 pt-10 sm:pb-28">
       <div className="container-content space-y-20">
         {/* Header */}
         <Reveal>
           <div className="flex flex-wrap items-baseline justify-between gap-3">
-            <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">Creativelaya</h2>
+            <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">Creativelaya</h1>
             <span className="chip">{creativelaya.category}</span>
           </div>
           <p className="mt-3 text-sm font-medium text-accentSoft">{creativelaya.subtitle}</p>
@@ -27,7 +27,7 @@ export default function Creativelaya() {
         {/* My role */}
         <Reveal>
           <div className="card">
-            <h3 className="text-xl font-semibold text-white">{creativelaya.myRole.title}</h3>
+            <h2 className="text-xl font-semibold text-white">{creativelaya.myRole.title}</h2>
             <p className="prose-copy mt-3 max-w-2xl">{creativelaya.myRole.intro}</p>
             <ul className="mt-5 grid gap-2 sm:grid-cols-2">
               {creativelaya.myRole.responsibilities.map((item) => (
@@ -43,15 +43,15 @@ export default function Creativelaya() {
 
         {/* The story */}
         <Reveal>
-          <h3 className="text-2xl font-semibold text-white sm:text-3xl">
+          <h2 className="text-2xl font-semibold text-white sm:text-3xl">
             From developer to engineer who leads developers
-          </h3>
+          </h2>
           <p className="prose-copy mt-3 max-w-2xl">{creativelaya.story.narrative}</p>
         </Reveal>
 
         {/* Design + engineering collaboration */}
         <Reveal>
-          <h3 className="text-xl font-semibold text-white">{creativelaya.collaboration.heading}</h3>
+          <h2 className="text-xl font-semibold text-white">{creativelaya.collaboration.heading}</h2>
           <p className="prose-copy mt-3 max-w-2xl">{creativelaya.collaboration.blurb}</p>
           <div className="mt-6 rounded-2xl border border-line bg-panel/40 p-6">
             <div className="flex flex-wrap items-center gap-2">
@@ -72,9 +72,9 @@ export default function Creativelaya() {
         {/* Leading fresher engineers */}
         <Reveal>
           <div className="card border-accent/30">
-            <h3 className="text-2xl font-semibold text-white sm:text-3xl">
+            <h2 className="text-2xl font-semibold text-white sm:text-3xl">
               {creativelaya.leading.heading}
-            </h3>
+            </h2>
             <p className="prose-copy mt-3 max-w-2xl">{creativelaya.leading.blurb}</p>
             <ul className="mt-5 grid gap-2 sm:grid-cols-2">
               {creativelaya.leading.highlights.map((item) => (
@@ -89,7 +89,7 @@ export default function Creativelaya() {
 
         {/* Lead from the front */}
         <Reveal>
-          <h3 className="text-xl font-semibold text-white">{creativelaya.refinement.heading}</h3>
+          <h2 className="text-xl font-semibold text-white">{creativelaya.refinement.heading}</h2>
           <p className="prose-copy mt-3 max-w-2xl">{creativelaya.refinement.blurb}</p>
           <div className="mt-6 flex flex-wrap gap-3">
             {creativelaya.refinement.visual.map((item) => (
@@ -110,12 +110,12 @@ export default function Creativelaya() {
 
         {/* What I learned */}
         <Reveal>
-          <h3 className="text-xl font-semibold text-white">What this project taught me</h3>
+          <h2 className="text-xl font-semibold text-white">What this project taught me</h2>
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
             {creativelaya.lessons.map((lesson, i) => (
               <div key={lesson.index} className="card">
                 <span className="font-mono text-sm text-accentSoft">{lesson.index}</span>
-                <h4 className="mt-2 text-base font-semibold text-white">{lesson.title}</h4>
+                <h3 className="mt-2 text-base font-semibold text-white">{lesson.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted">{lesson.body}</p>
               </div>
             ))}

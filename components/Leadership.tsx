@@ -11,29 +11,6 @@ export default function Leadership() {
           <p className="prose-copy mt-4 max-w-2xl">{leadership.blurb}</p>
         </Reveal>
 
-        <Reveal>
-          <div className="grid gap-4 sm:grid-cols-2">
-            <div className="card">
-              <p className="text-xs uppercase tracking-wider text-accentSoft">
-                Professional / Technical Leadership
-              </p>
-              <h3 className="mt-2 text-base font-semibold text-white">Creativelaya</h3>
-              <p className="mt-1 text-sm text-muted">
-                Led developers, mentored fresher frontend engineers and collaborated with designers on a
-                production website.
-              </p>
-            </div>
-            <div className="card">
-              <p className="text-xs uppercase tracking-wider text-accentSoft">Community Leadership</p>
-              <h3 className="mt-2 text-base font-semibold text-white">Founders Toastmasters Club</h3>
-              <p className="mt-1 text-sm text-muted">SAA → VPPR → VPE progression and club web presence.</p>
-            </div>
-          </div>
-          <p className="mt-3 text-xs text-muted">
-            Leadership experience both inside software development and outside the workplace.
-          </p>
-        </Reveal>
-
         {/* Timeline: horizontal on desktop, vertical on mobile */}
         <Reveal>
           <div className="relative">
@@ -76,26 +53,14 @@ export default function Leadership() {
         </Reveal>
 
         <Reveal>
-          <div className="grid gap-6 md:grid-cols-[1fr_1.2fr]">
-            <div className="card">
-              <h3 className="text-sm font-medium uppercase tracking-wider text-muted">Current</h3>
-              <p className="mt-2 text-lg font-semibold text-white">{leadership.current}</p>
-              <h3 className="mt-5 text-sm font-medium uppercase tracking-wider text-muted">Previous</h3>
-              <ul className="mt-2 space-y-1 text-sm text-muted">
-                {leadership.previous.map((p) => (
-                  <li key={p}>{p}</li>
-                ))}
-              </ul>
-            </div>
-            <div className="card">
-              <p className="prose-copy">{leadership.connection}</p>
-              <div className="mt-5 flex flex-wrap gap-2">
-                {leadership.skills.map((skill) => (
-                  <span key={skill} className="chip">
-                    {skill}
-                  </span>
-                ))}
-              </div>
+          <div className="card">
+            <p className="prose-copy">{leadership.connection}</p>
+            <div className="mt-5 flex flex-wrap gap-2">
+              {leadership.skills.map((skill) => (
+                <span key={skill} className="chip">
+                  {skill}
+                </span>
+              ))}
             </div>
           </div>
         </Reveal>
