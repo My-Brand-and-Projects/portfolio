@@ -18,6 +18,9 @@ export default function Creativelaya() {
             <span>
               <span className="text-white">Role:</span> {creativelaya.role}
             </span>
+            <span>
+              <span className="text-white">Involvement:</span> {creativelaya.involvement}
+            </span>
           </div>
         </Reveal>
 
@@ -81,7 +84,6 @@ export default function Creativelaya() {
                 </li>
               ))}
             </ul>
-            <p className="mt-5 text-xs text-muted">{creativelaya.leading.note}</p>
           </div>
         </Reveal>
 
@@ -120,25 +122,8 @@ export default function Creativelaya() {
           </div>
         </Reveal>
 
-        {/* Career progression */}
         <Reveal>
-          <h3 className="text-xl font-semibold text-white">{creativelaya.progression.heading}</h3>
-          <div className="mt-6 rounded-2xl border border-line bg-panel/40 p-6">
-            <div className="flex flex-wrap items-center gap-2">
-              {creativelaya.progression.flow.map((step, i) => (
-                <span key={step} className="flex items-center gap-2">
-                  <span className="rounded-lg bg-surface px-3 py-1.5 text-sm text-white">{step}</span>
-                  {i < creativelaya.progression.flow.length - 1 && (
-                    <span className="text-muted" aria-hidden>
-                      →
-                    </span>
-                  )}
-                </span>
-              ))}
-            </div>
-          </div>
-          <p className="mt-5 text-xs text-muted">{creativelaya.progression.note}</p>
-          <div className="mt-8">
+          <div>
             <a
               href={creativelaya.website}
               target="_blank"

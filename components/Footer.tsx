@@ -39,9 +39,6 @@ export default function Footer() {
             <InstaIcon className="h-4 w-4" />
             Instagram
           </a>
-          <a href="/brand-bible" className="transition-colors hover:text-accentSoft">
-            Brand Bible
-          </a>
         </div>
       </div>
     </footer>

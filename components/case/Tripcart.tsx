@@ -80,9 +80,6 @@ export default function Tripcart() {
                 </div>
               </div>
             </div>
-            <p className="mt-6 text-xs text-muted">
-              Architecture-level work — no measurement IDs, credentials or internal infrastructure are shown.
-            </p>
           </div>
         </Reveal>
 
@@ -91,7 +88,8 @@ export default function Tripcart() {
           <h3 className="text-2xl font-semibold text-white sm:text-3xl">{tripcart.paymentsHeadline}</h3>
           <p className="prose-copy mt-3 max-w-2xl">{tripcart.paymentsBlurb}</p>
           <div className="mt-8 rounded-2xl border border-line bg-panel/40 p-6">
-            <div className="flex flex-wrap items-center gap-3">
+            <p className="text-xs uppercase tracking-wider text-muted">Providers I&apos;ve worked with</p>
+            <div className="mt-4 flex flex-wrap items-center gap-3">
               <div className="flex flex-wrap gap-2">
                 {tripcart.paymentGateways.map((g) => (
                   <span key={g} className="chip">
@@ -100,11 +98,6 @@ export default function Tripcart() {
                 ))}
               </div>
             </div>
-            <p className="mt-5 text-xs text-muted">
-              Experience working across multiple payment ecosystems — each with its own APIs, authentication,
-              workflows, currencies and behaviors. Listed as exposure to these providers, not individual claims of
-              independent implementation.
-            </p>
           </div>
         </Reveal>
 
@@ -143,7 +136,7 @@ export default function Tripcart() {
                       <span className="rounded-lg bg-surface px-3 py-1.5 text-sm text-white">{step}</span>
                       {i < tripcart.caseStudy.flow.length - 1 && (
                         <span className="text-muted" aria-hidden>
-                          ↓
+                          →
                         </span>
                       )}
                     </span>
@@ -155,7 +148,6 @@ export default function Tripcart() {
                   {tripcart.outcomeStat.value}
                 </p>
                 <p className="mt-2 text-xs text-muted">{tripcart.outcomeStat.note}</p>
-                <p className="mt-3 text-sm text-muted">{tripcart.caseStudy.outcome}</p>
               </div>
             </div>
           </div>

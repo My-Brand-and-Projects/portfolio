@@ -6,6 +6,7 @@ export const profile = {
   heroHeadline: "I build products that work well — and feel even better.",
   heroSupporting:
     "I’m a Laravel developer focused on building and improving real-world SaaS products, combining backend engineering, frontend development, UI/UX thinking and product understanding.",
+  location: "Kathmandu, Nepal · Open to remote roles",
   heroCtaPrimary: { label: "View My Work", href: "#work" },
   heroCtaSecondary: { label: "Let's Connect", href: "#contact" },
   email: "bibekjaiswalpersonal045@gmail.com",
@@ -56,9 +57,17 @@ export const about = {
 export const experience = {
   company: "Codewing Solutions",
   role: "Laravel Developer",
-  note: "Bibek is currently working at Codewing Solutions.",
+  period: "Dec 2022 – Present",
+  note: "Joined as a frontend developer in December 2022, moved to PHP in January 2023, and have been a Laravel developer since February 2023.",
   description:
     "Working on real-world SaaS products across backend development, frontend development, integrations, payment systems, analytics, UI/UX and product improvements.",
+};
+
+export const education = {
+  school: "Medhavi College",
+  degree: "BCSIT, Information Technology",
+  period: "Nov 2023 – Present",
+  note: "Studying alongside my work at Codewing. Expected graduation: 2027.",
 };
 
 export const projects = [
@@ -199,8 +208,6 @@ export const tripcart = {
     challenges:
       "Payments, multi-tenant analytics, pricing, booking flows, emails, validation and production edge cases.",
     productThinking: "How functionality and UX work together.",
-    outcome:
-      "Tripcart publicly reports that 100+ travel agencies use the platform. (Reported by Tripcart — not a personal claim.)",
   },
   outcomeStat: {
     value: "100+ travel agencies",
@@ -212,7 +219,7 @@ export const coachpodium = {
   website: "https://coachpodium.com/",
   category: "SaaS · Coaching · Assessments · Lead Generation",
   role: "Laravel Developer",
-  involvement: "Joined in a later phase and built features across the product",
+  involvement: "Through Codewing Solutions, joining in a later phase",
   blurb:
     "CoachPodium is a SaaS platform for coaches focused on interactive assessments, lead generation and tools that help coaches engage with their audience.",
   publicFunctionality: [
@@ -229,7 +236,7 @@ export const coachpodium = {
     "Joined in a later phase and contributed across frontend and backend development, building features, integrations and user-facing experiences.",
   areas: {
     backend: "Laravel / PHP",
-    frontend: "Vue / Livewire / Alpine.js where applicable",
+    frontend: "Vue / Livewire / Alpine.js",
     integrations: "Third-party services and APIs",
     product: "Feature development + UI/UX refinement",
   },
@@ -250,6 +257,7 @@ export const creativelaya = {
   category: "Creative Agency · Web Development · Technical Leadership",
   subtitle: "Leading engineers. Collaborating with designers. Shipping a real product.",
   role: "Lead Engineer",
+  involvement: "Independent project, outside my role at Codewing",
   shortDescription:
     "Led the development team for Creativelaya's production website, working closely with the design team on UI/UX decisions while mentoring and guiding fresher frontend engineers and contributing technical refinements throughout the project.",
   myRole: {
@@ -268,7 +276,7 @@ export const creativelaya = {
       "Helping the team resolve technical issues",
       "Contributing hands-on engineering work",
     ],
-    distinction: "He led the engineers while remaining hands-on technically.",
+    distinction: "I led the engineers while staying hands-on in the code.",
   },
   story: {
     narrative:
@@ -302,7 +310,6 @@ export const creativelaya = {
       "Maintaining consistency across the project",
       "Balancing delivery with code quality",
     ],
-    note: "Technical leadership, not formal people management.",
   },
   refinement: {
     heading: "Lead from the front",
@@ -337,11 +344,6 @@ export const creativelaya = {
       body: "When you're responsible for the team's output, you start thinking about consistency, maintainability and delivery at a much broader level.",
     },
   ],
-  progression: {
-    heading: "Career progression",
-    flow: ["Developer", "Hands-on Product Engineer", "Technical Lead", "Product-minded Engineer"],
-    note: "Creativelaya represents the transition toward technical leadership. Not a formal company-wide promotion.",
-  },
   visitCta: { label: "Visit Creativelaya ↗", href: "https://creativelaya.com.np/" },
 };
 
@@ -364,14 +366,14 @@ export const toastmasters = {
     "Contact information",
   ],
   context:
-    "The site describes Founders Toastmasters as a Kathmandu-based club established in 2019 and shows 200+ meetings completed. These are club statistics, not personal achievements.",
+    "Founders Toastmasters is a Kathmandu-based club, established in 2019, with 200+ meetings completed.",
   whyHeadline: "A leadership role that became a product.",
   whyBlurb:
     "As VPPR, I wasn't only responsible for communications. I saw a practical problem: the club needed a stronger digital presence to make it easier for people to discover the club, understand what we do and take the next step toward joining a meeting. So I built the website.",
   steps: [
     { title: "Identify", body: "Digital presence opportunity" },
     { title: "Design", body: "Information architecture + UI/UX" },
-    { title: "Build", body: "Frontend + backend where applicable" },
+    { title: "Build", body: "Developed the site myself" },
     { title: "Launch", body: "Production website" },
     { title: "Improve", body: "Continue refining the experience" },
   ],

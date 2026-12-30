@@ -61,8 +61,8 @@ export default function CoachPodium() {
               <StudyBlock title="Product thinking" body={coachpodium.caseStudy.productThinking} />
               <StudyBlock title="What I learned" body={coachpodium.caseStudy.learned} />
             </div>
-            <div className="card">
-              <p className="text-xs uppercase tracking-wider text-muted">The engineering</p>
+            <div className="card self-start">
+              <p className="text-xs uppercase tracking-wider text-muted">The product flow</p>
               <div className="mt-4 flex flex-wrap items-center gap-2">
                 {coachpodium.caseStudy.flow.map((step, i) => (
                   <span key={step} className="flex items-center gap-2">
@@ -75,9 +75,6 @@ export default function CoachPodium() {
                   </span>
                 ))}
               </div>
-              <p className="mt-6 text-xs text-muted">
-                No user counts, revenue or performance metrics are claimed.
-              </p>
             </div>
           </div>
           <div className="mt-8">

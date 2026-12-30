@@ -41,7 +41,7 @@ export default function Philosophy() {
             <Reveal delay={120}>
               <div className="card h-full border-accent/40">
                 <h3 className="text-sm font-medium uppercase tracking-wider text-accentSoft">
-                  Bibek&apos;s approach
+                  My approach
                 </h3>
                 <Flow items={philosophy.bibek} accent />
               </div>

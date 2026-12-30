@@ -94,6 +94,7 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={160}>
             <p className="prose-copy mt-6 max-w-xl">{profile.heroSupporting}</p>
+            <p className="mt-4 text-sm text-accentSoft">{profile.location}</p>
           </Reveal>
           <Reveal delay={240}>
             <div className="mt-8 flex flex-wrap items-center gap-3">
