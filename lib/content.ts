@@ -598,7 +598,7 @@ export const brands: Record<
     personality: ["Warm", "Human", "Sophisticated", "Approachable", "Thoughtful", "Mature"],
     accentHex: "#FFB86B",
     description: "A thoughtful, human-centered product engineer.",
-    featured: "04",
+    featured: "01",
     hero: {
       label: "PROBLEM → PRODUCT → PEOPLE",
       highlight: "work well",
@@ -615,6 +615,6 @@ export const seo = {
   title: "Bibek Jaiswal — Laravel Developer & Product-minded Engineer",
   description:
     "Portfolio of Bibek Jaiswal, a Laravel developer building SaaS products with a focus on engineering, UI/UX, integrations and product improvement.",
-  canonical: "https://bibekjaiswal.com/",
+  canonical: "https://bibekkumarjaiswal.com.np/",
   ogImage: "/og.png",
 };
