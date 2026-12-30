@@ -101,8 +101,8 @@ export const projects = [
     name: "CoachPodium",
     category: "SaaS · Coaching Technology",
     summary:
-      "Contributing across frontend, backend and integrations, building and improving features on a coaching platform.",
-    tags: ["Laravel", "PHP", "Vue", "Integrations", "SaaS"],
+      "A platform for coaches to run assessments and capture leads. I integrated email verification and built the weekly coach reports.",
+    tags: ["Laravel", "PHP", "Vue", "Email", "Integrations"],
     cardCta: { label: "View Case Study", href: "/work/coachpodium" },
     visitCta: { label: "Visit CoachPodium", href: "https://coachpodium.com/" },
     priority: 3,
@@ -325,39 +325,49 @@ export const paylexer = {
 
 export const coachpodium = {
   website: "https://coachpodium.com/",
-  category: "SaaS · Coaching · Assessments · Lead Generation",
+  category: "SaaS · Coaching · Assessments",
   role: "Laravel Developer",
   involvement: "Through Codewing Solutions, joining in a later phase",
+  technologies: ["Laravel", "PHP", "Vue 3", "Pinia", "Tailwind CSS"],
   blurb:
-    "CoachPodium is a SaaS platform for coaches focused on interactive assessments, lead generation and tools that help coaches engage with their audience.",
-  publicFunctionality: [
-    "Interactive assessments",
-    "Lead capture",
-    "Assessment customization",
-    "Coach profiles",
-    "Email integrations",
-    "Embeddable assessments",
-    "Client management",
-    "Payment-related functionality",
+    "CoachPodium helps coaches run interactive assessments, capture leads and follow up with them. Most of my work was on email: checking addresses, reporting to coaches and helping build follow-up sequences.",
+  stories: [
+    {
+      title: "Checking emails before they become leads",
+      paragraphs: [
+        "A lead is only useful if the coach can reach them. Rather than build email checking from scratch, we used a third-party service. My part was finding a good way to handle it: I tried more than one service, then integrated the one we chose.",
+        "I also worked out how to handle the different results. Disposable addresses are rejected, addresses that can receive mail are accepted, and trusted domains still get through when the service can’t confirm them.",
+      ],
+    },
+    {
+      title: "A weekly report for coaches",
+      paragraphs: [
+        "I built a weekly summary email that shows coaches how they’re doing without having to log in. It covers assessments taken, profile views, button clicks and emails sent, with changes from the week before.",
+        "It also lists their top-performing assessments, so they can see what is working.",
+      ],
+    },
+    {
+      title: "Automated email sequences",
+      paragraphs: [
+        "I worked with the team on the feature that lets coaches send follow-up emails automatically. My part included the settings and editor screens, the email footer, validation and fixes to sending.",
+      ],
+    },
   ],
-  contribution:
-    "Joined in a later phase and contributed across frontend and backend development, building features, integrations and user-facing experiences.",
-  areas: {
-    backend: "Laravel / PHP",
-    frontend: "Vue / Livewire / Alpine.js",
-    integrations: "Third-party services and APIs",
-    product: "Feature development + UI/UX refinement",
-  },
-  caseStudy: {
-    product:
-      "CoachPodium helps coaches run interactive assessments that capture leads and turn audience engagement into client relationships.",
-    role: "Joined in a later phase and built features across frontend, backend and integrations.",
-    flow: ["Assessment", "User", "Lead", "Coach", "Follow-up", "Conversion"],
-    productThinking:
-      "Making assessments simple and engaging for end users while still useful for coaches.",
-    learned:
-      "Early product decisions shape everything afterward — clarity for the user and flexibility for the coach matter from day one.",
-  },
+  detailsHeadline: "Smaller improvements",
+  details: [
+    {
+      title: "Assessment activity",
+      body: "Added logging for when an assessment is started, when contact details are submitted and when the result is reached.",
+    },
+    {
+      title: "Safer forms",
+      body: "Added loading states to registration buttons, so a form isn’t submitted twice by accident.",
+    },
+    {
+      title: "Notification control",
+      body: "Added a setting that lets coaches turn email notifications on or off.",
+    },
+  ],
 };
 
 export const creativelaya = {
