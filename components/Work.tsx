@@ -25,7 +25,11 @@ export default function Work() {
           {projects.map((project, i) => {
             const isFeatured = project.index === featured;
             return (
-              <Reveal key={project.id} delay={i * 80}>
+              <Reveal
+                key={project.id}
+                delay={i * 80}
+                className={isFeatured ? "md:col-span-2" : ""}
+              >
                 <article
                   className={`card group flex h-full flex-col ${
                     isFeatured ? "border-accent/60 ring-1 ring-accent/30" : ""

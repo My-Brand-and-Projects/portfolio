@@ -5,7 +5,7 @@ export const profile = {
   eyebrow: "LARAVEL DEVELOPER · PRODUCT-MINDED ENGINEER",
   heroHeadline: "I build products that work well — and feel even better.",
   heroSupporting:
-    "I’m a Laravel developer focused on building and improving real-world SaaS products, combining backend engineering, frontend development, UI/UX thinking and product understanding.",
+    "I’m a Laravel developer who builds SaaS products. I’ve integrated 18 payment gateways across two products, and I care as much about how a product feels as how it works.",
   location: "Kathmandu, Nepal · Open to remote roles",
   heroCtaPrimary: { label: "View My Work", href: "#work" },
   heroCtaSecondary: { label: "Let's Connect", href: "#contact" },
@@ -84,8 +84,20 @@ export const projects = [
     priority: 1,
   },
   {
-    id: "coachpodium",
+    id: "paylexer",
     index: "02",
+    name: "PayLexer",
+    category: "SaaS · Payments",
+    summary:
+      "Integrated 11 payment gateways, and improved the interface details and user emails that make the product feel consistent.",
+    tags: ["TypeScript", "NestJS", "Next.js", "React", "PHP", "Payments", "UI/UX"],
+    cardCta: { label: "View Case Study", href: "/work/paylexer" },
+    visitCta: { label: "Visit PayLexer", href: "https://paylexer.com/" },
+    priority: 2,
+  },
+  {
+    id: "coachpodium",
+    index: "03",
     name: "CoachPodium",
     category: "SaaS · Coaching Technology",
     summary:
@@ -93,11 +105,11 @@ export const projects = [
     tags: ["Laravel", "PHP", "Vue", "Integrations", "SaaS"],
     cardCta: { label: "View Case Study", href: "/work/coachpodium" },
     visitCta: { label: "Visit CoachPodium", href: "https://coachpodium.com/" },
-    priority: 2,
+    priority: 3,
   },
   {
     id: "creativelaya",
-    index: "03",
+    index: "04",
     name: "Creativelaya",
     category: "Creative Agency · Technical Leadership",
     summary:
@@ -112,11 +124,11 @@ export const projects = [
     ],
     cardCta: { label: "View Case Study", href: "/work/creativelaya" },
     visitCta: { label: "Visit Creativelaya", href: "https://creativelaya.com.np/" },
-    priority: 3,
+    priority: 4,
   },
   {
     id: "toastmasters",
-    index: "04",
+    index: "05",
     name: "Founders Toastmasters Club",
     category: "Community · Leadership · Independent Build",
     summary:
@@ -124,7 +136,7 @@ export const projects = [
     tags: ["UI/UX", "Web Development", "Leadership", "Community"],
     cardCta: { label: "View Case Study", href: "/work/toastmasters" },
     visitCta: { label: "Visit Website", href: "https://founderstoastmasters.com/" },
-    priority: 4,
+    priority: 5,
   },
 ];
 
@@ -252,6 +264,61 @@ export const tripcart = {
     {
       title: "Performance",
       body: "Faster dashboard APIs and a lighter website frontend: icons and fonts hosted locally, optimized images and fewer unnecessary scripts.",
+    },
+  ],
+};
+
+export const paylexer = {
+  website: "https://paylexer.com/",
+  category: "SaaS · Payments",
+  role: "Laravel Developer",
+  involvement: "Through Codewing Solutions, ongoing",
+  technologies: ["TypeScript", "NestJS", "Next.js", "React", "PHP"],
+  blurb:
+    "PayLexer lets businesses connect payment gateways to their website and manage them from one dashboard, without needing a developer.",
+  stat: {
+    value: "100+ payment gateways",
+    note: "Publicly reported by PayLexer. I integrated 11 of them.",
+  },
+  gatewaysHeadline: "Eleven payment gateways",
+  gatewaysBlurb:
+    "I integrated these providers into PayLexer. They serve different markets and each works in its own way, but connecting one should feel the same as connecting any other.",
+  gateways: [
+    "Datatrans",
+    "PostFinance Checkout",
+    "PayVector",
+    "Redsys",
+    "Shift4",
+    "Billplz",
+    "PayU Africa",
+    "WooshPay",
+    "2C2P",
+    "Paynecta",
+    "Beam Checkout",
+  ],
+  detailsHeadline: "The small things people forget",
+  detailsBlurb:
+    "My work wasn’t only integrations. I also improved parts of the core product, mostly the details that are easy to miss but make a product feel finished.",
+  details: [
+    {
+      title: "Page titles",
+      body: "Gave attention to the titles that tell people where they are in the product.",
+    },
+    {
+      title: "Search fields",
+      body: "Fixed inconsistent placeholder text, so search reads the same way across the product.",
+    },
+    {
+      title: "Gateway listing banners",
+      body: "Made the banners on the payment gateways listing page follow one pattern.",
+    },
+    {
+      title: "User emails",
+      body: "Gave them a shared layout, a logo header and consistent warnings, using what I learned from building email notifications in Tripcart.",
+    },
+    {
+      title: "WordPress plugins",
+      body: "Improved how order amounts, tax and refunds are handled for stores using WooCommerce, Easy Digital Downloads and FluentCart.",
     },
   ],
 };
@@ -453,8 +520,8 @@ export const leadership = {
 };
 
 export const stack = {
-  core: ["PHP", "Laravel", "MySQL"],
-  frontend: ["Vue.js", "Livewire", "Alpine.js"],
+  core: ["PHP", "Laravel", "MySQL", "TypeScript", "NestJS"],
+  frontend: ["Vue.js", "Livewire", "Alpine.js", "React", "Next.js"],
   infrastructure: [
     { name: "Git", note: "" },
     { name: "Linux", note: "" },
@@ -469,6 +536,7 @@ export const stack = {
     "Revolut",
     "Getnet — Chile",
     "Razorpay",
+    ...paylexer.gateways,
   ],
 };
 

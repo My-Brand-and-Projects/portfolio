@@ -6,6 +6,7 @@ import Nav from "@/components/Nav";
 import CursorGlow from "@/components/CursorGlow";
 import Footer from "@/components/Footer";
 import Tripcart from "@/components/case/Tripcart";
+import PayLexer from "@/components/case/PayLexer";
 import CoachPodium from "@/components/case/CoachPodium";
 import Creativelaya from "@/components/case/Creativelaya";
 import Toastmasters from "@/components/case/Toastmasters";
@@ -13,6 +14,7 @@ import { profile, projects, seo } from "@/lib/content";
 
 const caseStudies: Record<string, ComponentType> = {
   tripcart: Tripcart,
+  paylexer: PayLexer,
   coachpodium: CoachPodium,
   creativelaya: Creativelaya,
   toastmasters: Toastmasters,
