@@ -277,15 +277,15 @@ export const paylexer = {
   blurb:
     "PayLexer lets businesses connect payment gateways to their website and manage them from one dashboard, without needing a developer.",
   stat: {
-    value: "100+ payment gateways",
+    value: "146+ payment gateways",
     note: "Publicly reported by PayLexer. I integrated 11 of them.",
   },
   productImage: {
-    src: "/images/paylexer/dashboard.webp",
-    width: 1284,
-    height: 780,
-    alt: "PayLexer dashboard with a setup guide, sales totals and a configured payment gateway card",
-    caption: "The product: PayLexer’s dashboard with sample data. Image from paylexer.com.",
+    src: "/images/paylexer/homepage.webp",
+    width: 2112,
+    height: 1189,
+    alt: "PayLexer homepage with the headline Payment Integration Solution for WordPress above a preview of the dashboard",
+    caption: "The product: PayLexer’s homepage, with a preview of the dashboard.",
   },
   gatewaysHeadline: "Eleven payment gateways",
   gatewaysBlurb:
@@ -304,16 +304,16 @@ export const paylexer = {
     "Beam Checkout",
   ],
   configureImage: {
-    src: "/images/paylexer/configure-2c2p.webp",
-    width: 1456,
-    height: 814,
+    src: "/images/paylexer/configure-2c2p-2.webp",
+    width: 2112,
+    height: 1189,
     alt: "PayLexer’s setup page for 2C2P, with empty merchant ID, secret key and private key fields and help text",
     caption: "Setting up 2C2P, one of the gateways I integrated.",
   },
   listingImage: {
-    src: "/images/paylexer/gateway-listing.webp",
-    width: 1568,
-    height: 781,
+    src: "/images/paylexer/gateway-listing-2.webp",
+    width: 2112,
+    height: 1189,
     alt: "PayLexer’s payment gateways page showing PostFinance, Redsys and 2C2P cards with matching banners",
     caption: "The payment gateways page. PostFinance, Redsys and 2C2P are all gateways I integrated.",
   },
@@ -353,18 +353,18 @@ export const coachpodium = {
   blurb:
     "CoachPodium helps coaches run interactive Wheel of Life assessments, capture leads and follow up with them. Most of my work was on email: checking addresses, reporting to coaches and helping build follow-up sequences.",
   productImage: {
-    src: "/images/coachpodium/assessment-result.webp",
-    width: 1180,
-    height: 713,
+    src: "/images/coachpodium/assessment-result-2.webp",
+    width: 2112,
+    height: 1189,
     alt: "CoachPodium assessment result showing a Wheel of Life chart next to a coach’s profile and call to action",
-    caption: "The product: an assessment result next to the coach’s call to action. Image from coachpodium.com.",
+    caption: "The product: an assessment result next to the coach’s call to action, from CoachPodium’s public demo.",
   },
-  formImage: {
-    src: "/images/coachpodium/email-form.webp",
-    width: 580,
-    height: 515,
-    alt: "CoachPodium form asking for a name and email address before an assessment begins",
-    caption: "The form where people enter their email. The check I integrated runs here. Image from coachpodium.com.",
+  submissionImage: {
+    src: "/images/coachpodium/submission.webp",
+    width: 2112,
+    height: 1189,
+    alt: "CoachPodium dashboard with a submitted Wheel of Life result open over the list of submissions",
+    caption: "A submitted assessment, as a coach sees it in the dashboard.",
   },
   stories: [
     {
@@ -411,9 +411,9 @@ export const coachpodium = {
 export const creativelaya = {
   website: "https://creativelaya.com.np/",
   homepageImage: {
-    src: "/images/creativelaya/homepage.webp",
-    width: 1528,
-    height: 784,
+    src: "/images/creativelaya/homepage-2.webp",
+    width: 2112,
+    height: 1195,
     alt: "Creativelaya homepage with the headline Build Your Brand With Creativelaya",
     caption: "The live homepage. I led the development team that built the site.",
   },
@@ -513,16 +513,16 @@ export const creativelaya = {
 export const toastmasters = {
   website: "https://founderstoastmasters.com/",
   homepageImage: {
-    src: "/images/toastmasters/homepage.webp",
-    width: 1391,
-    height: 868,
+    src: "/images/toastmasters/homepage-2.webp",
+    width: 2112,
+    height: 1358,
     alt: "Founders Toastmasters Club homepage with a headline, a group photo, club numbers and meeting details",
     caption: "The homepage I designed and built. When and where the club meets is on the first screen.",
   },
   meetingImage: {
-    src: "/images/toastmasters/meeting-flow.webp",
-    width: 1372,
-    height: 858,
+    src: "/images/toastmasters/meeting-flow-2.webp",
+    width: 1374,
+    height: 1090,
     alt: "Timeline of a typical club meeting, from welcome to evaluations, with the time of each part",
     caption: "The meeting timeline, so guests know what to expect before they visit.",
   },

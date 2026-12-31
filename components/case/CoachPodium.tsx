@@ -48,11 +48,6 @@ export default function CoachPodium() {
                     {paragraph}
                   </p>
                 ))}
-                {story.id === "email-verification" && (
-                  <div className="max-w-md pt-4">
-                    <Figure {...coachpodium.formImage} />
-                  </div>
-                )}
               </div>
             </div>
           </Reveal>
@@ -68,6 +63,9 @@ export default function CoachPodium() {
                   <p className="mt-2 text-sm leading-relaxed text-muted">{detail.body}</p>
                 </div>
               ))}
+            </div>
+            <div className="mt-10">
+              <Figure {...coachpodium.submissionImage} />
             </div>
           </div>
         </Reveal>

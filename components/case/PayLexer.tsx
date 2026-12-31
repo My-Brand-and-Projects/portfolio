@@ -41,7 +41,7 @@ export default function PayLexer() {
         </Reveal>
 
         <Reveal>
-          <Figure {...paylexer.productImage} priority framed={false} />
+          <Figure {...paylexer.productImage} priority />
         </Reveal>
 
         <Reveal>
