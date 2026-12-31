@@ -330,9 +330,24 @@ export const coachpodium = {
   involvement: "Through Codewing Solutions, joining in a later phase",
   technologies: ["Laravel", "PHP", "Vue 3", "Pinia", "Tailwind CSS"],
   blurb:
-    "CoachPodium helps coaches run interactive assessments, capture leads and follow up with them. Most of my work was on email: checking addresses, reporting to coaches and helping build follow-up sequences.",
+    "CoachPodium helps coaches run interactive Wheel of Life assessments, capture leads and follow up with them. Most of my work was on email: checking addresses, reporting to coaches and helping build follow-up sequences.",
+  productImage: {
+    src: "/images/coachpodium/assessment-result.webp",
+    width: 1180,
+    height: 713,
+    alt: "CoachPodium assessment result showing a Wheel of Life chart next to a coach’s profile and call to action",
+    caption: "The product: an assessment result next to the coach’s call to action. Image from coachpodium.com.",
+  },
+  formImage: {
+    src: "/images/coachpodium/email-form.webp",
+    width: 580,
+    height: 515,
+    alt: "CoachPodium form asking for a name and email address before an assessment begins",
+    caption: "The form where people enter their email. The check I integrated runs here. Image from coachpodium.com.",
+  },
   stories: [
     {
+      id: "email-verification",
       title: "Checking emails before they become leads",
       paragraphs: [
         "A lead is only useful if the coach can reach them. Rather than build email checking from scratch, we used a third-party service. My part was finding a good way to handle it: I tried more than one service, then integrated the one we chose.",
@@ -340,6 +355,7 @@ export const coachpodium = {
       ],
     },
     {
+      id: "weekly-report",
       title: "A weekly report for coaches",
       paragraphs: [
         "I built a weekly summary email that shows coaches how they’re doing without having to log in. It covers assessments taken, profile views, button clicks and emails sent, with changes from the week before.",
@@ -347,6 +363,7 @@ export const coachpodium = {
       ],
     },
     {
+      id: "email-sequences",
       title: "Automated email sequences",
       paragraphs: [
         "I worked with the team on the feature that lets coaches send follow-up emails automatically. My part included the settings and editor screens, the email footer, validation and fixes to sending.",
