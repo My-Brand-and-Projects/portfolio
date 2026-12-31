@@ -50,6 +50,7 @@ export const metadata: Metadata = {
     images: [seo.ogImage],
   },
   robots: { index: true, follow: true },
+  verification: { google: "4wb8HdXbHiiKKUS5aA79eLxCIExRRc8PkzMtD8aoBVQ" },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
