@@ -1,6 +1,6 @@
 import { profile } from "@/lib/content";
 import BrandMark from "./BrandMark";
-import { InstaIcon } from "./icons";
+import { GithubIcon, InstaIcon, LinkedinIcon } from "./icons";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -18,16 +18,18 @@ export default function Footer() {
             href={profile.socials.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="transition-colors hover:text-accentSoft"
+            className="inline-flex items-center gap-1.5 transition-colors hover:text-accentSoft"
           >
+            <GithubIcon className="h-4 w-4" />
             GitHub
           </a>
           <a
             href={profile.socials.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="transition-colors hover:text-accentSoft"
+            className="inline-flex items-center gap-1.5 transition-colors hover:text-accentSoft"
           >
+            <LinkedinIcon className="h-4 w-4" />
             LinkedIn
           </a>
           <a

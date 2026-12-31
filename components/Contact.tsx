@@ -1,6 +1,6 @@
 import Reveal from "./Reveal";
 import { contact, profile } from "@/lib/content";
-import { GithubIcon, LinkedinIcon, InstaIcon } from "./icons";
+import { GithubIcon, LinkedinIcon, InstaIcon, MailIcon } from "./icons";
 
 export default function Contact() {
   return (
@@ -39,6 +39,7 @@ export default function Contact() {
                 {contact.buttons.instagram}
               </a>
               <a href={`mailto:${profile.email}`} className="btn-secondary">
+                <MailIcon className="h-4 w-4" />
                 {contact.buttons.email}
               </a>
             </div>

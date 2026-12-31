@@ -67,7 +67,7 @@ export const education = {
   school: "Medhavi College",
   degree: "BCSIT, Information Technology",
   period: "Nov 2023 – Present",
-  note: "Studying alongside my work at Codewing. Expected graduation: 2027.",
+  note: "Studying alongside my work at Codewing.",
 };
 
 export const projects = [
