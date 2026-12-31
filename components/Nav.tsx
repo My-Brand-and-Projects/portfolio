@@ -26,7 +26,7 @@ export default function Nav() {
           href="/#top"
           className="flex items-center gap-2 text-sm font-semibold tracking-tight text-white"
         >
-          <BrandMark size={22} className="text-accent" />
+          <BrandMark size={32} className="text-accent" />
           <span>{nav.brand}</span>
         </a>
 

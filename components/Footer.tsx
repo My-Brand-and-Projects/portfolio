@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="border-t border-line">
       <div className="container-content flex flex-col items-center justify-between gap-4 py-8 sm:flex-row">
         <div className="flex items-center gap-3">
-          <BrandMark size={26} className="text-accent" />
+          <BrandMark size={32} className="text-accent" />
           <p className="text-sm text-muted">
             © {year} {profile.name}. Built as a product, not just a portfolio.
           </p>

@@ -133,7 +133,7 @@ export default function BrandBiblePage() {
                 <BrandMark size={56} className="text-accent" />
               </div>
               <div>
-                <p className="text-sm text-white">Geometric monogram</p>
+                <p className="text-sm text-white">Mountain and sun mark</p>
                 <p className="mt-1 max-w-md text-sm text-muted">
                   Works as favicon, navigation mark, GitHub/LinkedIn avatar, resume mark and presentation
                   mark. Keep minimum size at 24px and preserve clear space equal to the mark&apos;s cap height.
