@@ -1,4 +1,5 @@
 import Reveal from "../Reveal";
+import Figure from "../Figure";
 import { toastmasters } from "@/lib/content";
 import { ArrowUpRight } from "../icons";
 
@@ -18,6 +19,10 @@ export default function Toastmasters() {
         </Reveal>
 
         <Reveal>
+          <Figure {...toastmasters.homepageImage} priority />
+        </Reveal>
+
+        <Reveal>
           <h2 className="text-2xl font-semibold text-white sm:text-3xl">{toastmasters.whyHeadline}</h2>
           <p className="prose-copy mt-3 max-w-2xl">{toastmasters.whyBlurb}</p>
         </Reveal>
@@ -32,6 +37,10 @@ export default function Toastmasters() {
               </div>
             ))}
           </div>
+        </Reveal>
+
+        <Reveal>
+          <Figure {...toastmasters.meetingImage} />
         </Reveal>
 
         <div className="grid gap-6 md:grid-cols-2">

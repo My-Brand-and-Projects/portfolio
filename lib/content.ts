@@ -410,6 +410,13 @@ export const coachpodium = {
 
 export const creativelaya = {
   website: "https://creativelaya.com.np/",
+  homepageImage: {
+    src: "/images/creativelaya/homepage.webp",
+    width: 1528,
+    height: 784,
+    alt: "Creativelaya homepage with the headline Build Your Brand With Creativelaya",
+    caption: "The live homepage. I led the development team that built the site.",
+  },
   category: "Creative Agency · Web Development · Technical Leadership",
   subtitle: "Leading engineers. Collaborating with designers. Shipping a real product.",
   role: "Lead Engineer",
@@ -505,6 +512,20 @@ export const creativelaya = {
 
 export const toastmasters = {
   website: "https://founderstoastmasters.com/",
+  homepageImage: {
+    src: "/images/toastmasters/homepage.webp",
+    width: 1391,
+    height: 868,
+    alt: "Founders Toastmasters Club homepage with a headline, a group photo, club numbers and meeting details",
+    caption: "The homepage I designed and built. When and where the club meets is on the first screen.",
+  },
+  meetingImage: {
+    src: "/images/toastmasters/meeting-flow.webp",
+    width: 1372,
+    height: 858,
+    alt: "Timeline of a typical club meeting, from welcome to evaluations, with the time of each part",
+    caption: "The meeting timeline, so guests know what to expect before they visit.",
+  },
   category: "Community · Leadership · Independent Build",
   label: "Designed & Built Independently",
   narrative:

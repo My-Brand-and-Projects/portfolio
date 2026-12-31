@@ -1,4 +1,5 @@
 import Reveal from "../Reveal";
+import Figure from "../Figure";
 import { creativelaya } from "@/lib/content";
 import { ArrowUpRight } from "../icons";
 
@@ -22,6 +23,10 @@ export default function Creativelaya() {
               <span className="text-white">Involvement:</span> {creativelaya.involvement}
             </span>
           </div>
+        </Reveal>
+
+        <Reveal>
+          <Figure {...creativelaya.homepageImage} priority />
         </Reveal>
 
         {/* My role */}
