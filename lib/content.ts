@@ -280,6 +280,13 @@ export const paylexer = {
     value: "100+ payment gateways",
     note: "Publicly reported by PayLexer. I integrated 11 of them.",
   },
+  productImage: {
+    src: "/images/paylexer/dashboard.webp",
+    width: 1284,
+    height: 780,
+    alt: "PayLexer dashboard with a setup guide, sales totals and a configured payment gateway card",
+    caption: "The product: PayLexer’s dashboard with sample data. Image from paylexer.com.",
+  },
   gatewaysHeadline: "Eleven payment gateways",
   gatewaysBlurb:
     "I integrated these providers into PayLexer. They serve different markets and each works in its own way, but connecting one should feel the same as connecting any other.",
@@ -296,6 +303,20 @@ export const paylexer = {
     "Paynecta",
     "Beam Checkout",
   ],
+  configureImage: {
+    src: "/images/paylexer/configure-2c2p.webp",
+    width: 1456,
+    height: 814,
+    alt: "PayLexer’s setup page for 2C2P, with empty merchant ID, secret key and private key fields and help text",
+    caption: "Setting up 2C2P, one of the gateways I integrated.",
+  },
+  listingImage: {
+    src: "/images/paylexer/gateway-listing.webp",
+    width: 1568,
+    height: 781,
+    alt: "PayLexer’s payment gateways page showing PostFinance, Redsys and 2C2P cards with matching banners",
+    caption: "The payment gateways page. PostFinance, Redsys and 2C2P are all gateways I integrated.",
+  },
   detailsHeadline: "The small things people forget",
   detailsBlurb:
     "My work wasn’t only integrations. I also improved parts of the core product, mostly the details that are easy to miss but make a product feel finished.",

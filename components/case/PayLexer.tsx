@@ -1,4 +1,5 @@
 import Reveal from "../Reveal";
+import Figure from "../Figure";
 import { paylexer } from "@/lib/content";
 import { ArrowUpRight } from "../icons";
 
@@ -40,6 +41,10 @@ export default function PayLexer() {
         </Reveal>
 
         <Reveal>
+          <Figure {...paylexer.productImage} priority framed={false} />
+        </Reveal>
+
+        <Reveal>
           <div className="card border-accent/30">
             <h2 className="text-2xl font-semibold text-white sm:text-3xl">{paylexer.gatewaysHeadline}</h2>
             <p className="prose-copy mt-3 max-w-2xl">{paylexer.gatewaysBlurb}</p>
@@ -54,6 +59,10 @@ export default function PayLexer() {
         </Reveal>
 
         <Reveal>
+          <Figure {...paylexer.configureImage} />
+        </Reveal>
+
+        <Reveal>
           <h2 className="text-2xl font-semibold text-white sm:text-3xl">{paylexer.detailsHeadline}</h2>
           <p className="prose-copy mt-3 max-w-2xl">{paylexer.detailsBlurb}</p>
           <div className="mt-8 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
@@ -63,6 +72,9 @@ export default function PayLexer() {
                 <p className="mt-2 text-sm leading-relaxed text-muted">{detail.body}</p>
               </div>
             ))}
+          </div>
+          <div className="mt-10">
+            <Figure {...paylexer.listingImage} />
           </div>
         </Reveal>
       </div>
