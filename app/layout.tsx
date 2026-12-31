@@ -51,12 +51,13 @@ export const metadata: Metadata = {
   },
   robots: { index: true, follow: true },
   verification: { google: "4wb8HdXbHiiKKUS5aA79eLxCIExRRc8PkzMtD8aoBVQ" },
+  // Raise ?v= when an icon changes: browsers and Cloudflare cache these by address.
   icons: {
     icon: [
-      { url: "/favicon.ico", sizes: "16x16 32x32 48x48" },
-      { url: "/favicon.svg", type: "image/svg+xml", sizes: "any" },
+      { url: "/favicon.ico?v=2", sizes: "16x16 32x32 48x48" },
+      { url: "/favicon.svg?v=2", type: "image/svg+xml", sizes: "any" },
     ],
-    apple: "/apple-touch-icon.png",
+    apple: "/apple-touch-icon.png?v=2",
   },
 };
 

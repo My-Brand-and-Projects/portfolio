@@ -721,5 +721,5 @@ export const seo = {
   description:
     "Portfolio of Bibek Jaiswal, a Laravel developer building SaaS products with a focus on engineering, UI/UX, integrations and product improvement.",
   canonical: "https://bibekkumarjaiswal.com.np/",
-  ogImage: "/og.png",
+  ogImage: "/og.png?v=2",
 };
