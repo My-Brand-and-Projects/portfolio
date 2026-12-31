@@ -595,7 +595,8 @@ export const stack = {
     { name: "Git", note: "" },
     { name: "Linux", note: "" },
     { name: "Nginx", note: "" },
-    { name: "Cloudflare", note: "Currently learning and expanding knowledge in this area." },
+    { name: "Backblaze B2", note: "" },
+    { name: "Cloudflare", note: "" },
   ],
   integrations: [
     "Himalayan Bank Limited",
@@ -606,6 +607,24 @@ export const stack = {
     "Getnet — Chile",
     "Razorpay",
     ...paylexer.gateways,
+  ],
+  serverWork: [
+    {
+      title: "Off-server backups",
+      body: "Wrote a nightly backup script that encrypts a live product’s database and uploaded files, then stores them on Backblaze B2 with 30 days of history.",
+    },
+    {
+      title: "Server migrations",
+      body: "Worked on moving applications from one server to another.",
+    },
+    {
+      title: "Deployments",
+      body: "Documented the manual release steps for a live SaaS product and removed its old, unused deployment pipeline.",
+    },
+    {
+      title: "Domains and Cloudflare",
+      body: "Worked on custom domains for a multi-tenant product, including cleaning up Cloudflare and old cached pages when a domain is removed.",
+    },
   ],
 };
 

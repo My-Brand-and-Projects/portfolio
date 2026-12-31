@@ -64,6 +64,18 @@ export default function Stack() {
             </div>
           </div>
         </Reveal>
+
+        <Reveal>
+          <h3 className="text-2xl font-semibold text-white">Server work</h3>
+          <div className="mt-6 grid gap-x-10 gap-y-8 sm:grid-cols-2">
+            {stack.serverWork.map((item) => (
+              <div key={item.title}>
+                <h4 className="text-base font-semibold text-white">{item.title}</h4>
+                <p className="mt-2 text-sm leading-relaxed text-muted">{item.body}</p>
+              </div>
+            ))}
+          </div>
+        </Reveal>
       </div>
     </section>
   );
